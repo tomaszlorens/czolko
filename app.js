@@ -24,7 +24,7 @@ $("#start-game").addEventListener("click",()=>{state.difficulty=$("#difficulty")
 $("#correct-word").addEventListener("click",()=>mark(true));$("#skip-word").addEventListener("click",()=>mark(false));
 $("#forehead-correct").addEventListener("click",()=>mark(true));$("#forehead-skip").addEventListener("click",()=>mark(false));
 $("#next-round").addEventListener("click",next);$("#quit-game").addEventListener("click",quit);$("#play-again").addEventListener("click",()=>openSetup(state.mode));
-let tiltReady=false,tiltArmed=false,tiltCandidate=0,tiltSamples=0;
+let tiltReady=false,tiltArmed=false,tiltCandidate=0,tiltSamples=0,tiltBaseline=null;
 async function enableTilt(){
  if(typeof DeviceOrientationEvent==="undefined"){alert("Ta przeglądarka nie obsługuje czujnika ruchu. Użyj przycisków na ekranie.");return}
  try{
@@ -33,26 +33,30 @@ async function enableTilt(){
    if(permission!=="granted")throw Error("Brak zgody na czujnik");
   }
   window.removeEventListener("deviceorientation",onTilt);
+  tiltReady=true;tiltArmed=false;tiltCandidate=0;tiltSamples=0;tiltBaseline=null;
   window.addEventListener("deviceorientation",onTilt);
-  tiltReady=true;tiltArmed=false;tiltSamples=0;
   $("#enable-tilt").textContent="Przechylenie aktywne ✓";
  }catch(e){alert("Nie udało się włączyć czujnika. Możesz nadal używać przycisków.")}
 }
 function onTilt(e){
  if(!tiltReady||state.mode!=="forehead"||!$("#play-screen").classList.contains("active"))return;
- const rawAngle=Number(screen.orientation?.angle ?? window.orientation ?? 0);
- const angle=((rawAngle%360)+360)%360;
- let value=(angle===90||angle===270)?e.gamma:e.beta;
- if(angle===270)value=-value;
+ const angle=Number(screen.orientation?.angle ?? window.orientation ?? 0);
+ const isLandscape=window.innerWidth>window.innerHeight;
+ let value=isLandscape?e.gamma:e.beta;
+ if(isLandscape&&((angle%360+360)%360)===270)value=-value;
  if(value===null||value===undefined)return;
 
- // Wymagaj powrotu do neutralnej pozycji przed kolejnym gestem.
- if(Math.abs(value)<20){tiltArmed=true;tiltSamples=0;return}
+ // Ustal pozycję bazową telefonu po aktywacji czujnika.
+ if(tiltBaseline===null){tiltBaseline=value;tiltArmed=true;return}
+ const delta=value-tiltBaseline;
+
+ // Po każdym geście wróć w okolice pozycji bazowej, aby uzbroić następny.
+ if(Math.abs(delta)<10){tiltArmed=true;tiltSamples=0;tiltCandidate=0;return}
  if(!tiltArmed)return;
 
- // Gest musi być wyraźny i utrzymany przez kilka odczytów czujnika.
- if(Math.abs(value)<55){tiltSamples=0;return}
- const direction=value>0?1:-1;
+ // Ruch o co najmniej 25 stopni, potwierdzony w 3 kolejnych odczytach.
+ if(Math.abs(delta)<25){tiltSamples=0;return}
+ const direction=delta>0?1:-1;
  if(direction!==tiltCandidate){tiltCandidate=direction;tiltSamples=1;return}
  tiltSamples++;
  if(tiltSamples>=3){

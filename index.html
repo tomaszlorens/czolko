@@ -12,7 +12,7 @@
 </head>
 <body>
   <main id="app" class="app-shell">
-    <header class="topbar"><a class="brand" href="./">CZÓŁKO<span>!</span></a><span class="topbar-note">GRA IMPREZOWA</span></header>
+    <header class="topbar"><a class="brand" href="./">CZÓŁKO<span>!</span></a><div class="topbar-actions"><span class="topbar-note">GRA IMPREZOWA</span><button id="open-admin" class="admin-trigger" aria-label="Zarządzaj hasłami" title="Zarządzaj hasłami">⚙</button></div></header>
     <section id="home-screen" class="screen active">
       <div class="hero"><p class="eyebrow">ZGADNIJ, ZANIM MINIE CZAS</p><h1>Co masz<br><span>na czole?</span></h1><p class="intro">Wybierz tryb, zbierz ekipę i sprawdź, kto najlepiej zna swoich znajomych.</p></div>
       <div class="mode-grid">
@@ -35,6 +35,29 @@
       </div>
       <div class="panel"><div class="panel-heading"><div><strong>Kategorie</strong><small>Wybierz jedną lub kilka</small></div><button id="select-all-categories" class="text-button">Zaznacz wszystkie</button></div><div id="category-list" class="category-list"></div></div>
       <button id="start-game" class="primary-button">Rozpocznij grę <span>→</span></button>
+    </section>
+    <section id="admin-screen" class="screen">
+      <button class="back-button" data-go="home-screen">← Menu główne</button>
+      <p class="eyebrow">BAZA HASEŁ</p><h2>Zarządzanie hasłami</h2>
+      <div class="admin-stats"><strong id="admin-total">0</strong><span>haseł w Twojej bazie</span><strong id="admin-categories">0</strong><span>kategorii</span></div>
+      <div class="panel">
+        <div class="panel-heading"><div><strong id="word-form-title">Dodaj hasło</strong><small>Uzupełnij dane i zapisz w swojej bazie</small></div></div>
+        <form id="word-form" class="word-form">
+          <input id="word-input" maxlength="80" placeholder="Treść hasła" required>
+          <div class="admin-form-row"><input id="word-category-input" list="category-suggestions" maxlength="40" placeholder="Kategoria" required><datalist id="category-suggestions"></datalist>
+          <select id="word-difficulty"><option>Łatwe</option><option selected>Średnie</option><option>Trudne</option></select></div>
+          <div class="admin-form-actions"><button type="submit" id="save-word" class="primary-button">Dodaj hasło</button><button type="button" id="cancel-edit" class="secondary-button hidden">Anuluj</button></div>
+        </form>
+      </div>
+      <div class="panel">
+        <div class="admin-tools"><input id="word-search" placeholder="Szukaj hasła..."><select id="word-filter-category"><option value="">Wszystkie kategorie</option></select><select id="word-filter-difficulty"><option value="">Każdy poziom</option><option>Łatwe</option><option>Średnie</option><option>Trudne</option></select></div>
+        <div id="admin-word-list" class="admin-word-list"></div><p id="admin-list-count" class="admin-list-count"></p>
+      </div>
+      <div class="panel">
+        <strong>Import i eksport bazy</strong><p class="admin-help">Zmiany są zapisywane lokalnie w tej przeglądarce. Wyeksportuj JSON, aby przenieść bazę na inne urządzenie lub zaktualizować plik w repozytorium.</p>
+        <div class="admin-form-actions"><button id="export-words" class="secondary-button">Eksportuj JSON ↓</button><button id="import-words" class="secondary-button">Importuj JSON ↑</button><input id="import-file" type="file" accept="application/json,.json" class="hidden"></div>
+        <button id="reset-words" class="text-button reset-button">Przywróć bazę początkową</button>
+      </div>
     </section>
     <section id="play-screen" class="screen">
       <div class="play-top"><button class="back-button" id="quit-game">✕ Zakończ</button><span id="round-label">RUNDA 1</span></div>

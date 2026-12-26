@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="CZÓŁKO - imprezowa gra w zgadywanie haseł.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <title>CZÓŁKO</title>
+</head>
+<body>
+  <main id="app" class="app-shell">
+    <header class="topbar"><a class="brand" href="./">CZÓŁKO<span>!</span></a><span class="topbar-note">GRA IMPREZOWA</span></header>
+    <section id="home-screen" class="screen active">
+      <div class="hero"><p class="eyebrow">ZGADNIJ, ZANIM MINIE CZAS</p><h1>Co masz<br><span>na czole?</span></h1><p class="intro">Wybierz tryb, zbierz ekipę i sprawdź, kto najlepiej zna swoich znajomych.</p></div>
+      <div class="mode-grid">
+        <button class="mode-card" data-mode="teams"><span class="mode-icon">👥</span><strong>Gra drużynowa</strong><small>Opisuj hasła swojej drużynie</small><span class="mode-arrow">→</span></button>
+        <button class="mode-card" data-mode="forehead"><span class="mode-icon">🤳</span><strong>Klasyczne Czółko</strong><small>Przyłóż telefon do czoła i zgaduj</small><span class="mode-arrow">→</span></button>
+      </div>
+      <p class="home-foot">Grajcie razem. Śmiejcie się głośno.</p>
+    </section>
+    <section id="setup-screen" class="screen">
+      <button class="back-button" data-go="home-screen">← Wróć</button>
+      <p class="eyebrow">KONFIGURACJA GRY</p><h2 id="setup-title">Ustaw rozgrywkę</h2>
+      <div id="team-settings" class="panel hidden">
+        <label for="team-count">Liczba drużyn</label><select id="team-count"><option>2</option><option>3</option><option>4</option></select>
+        <div id="team-names" class="team-name-list"></div>
+        <label for="round-count">Liczba rund</label><select id="round-count"><option value="3">3 rundy</option><option value="5" selected>5 rund</option><option value="10">10 rund</option></select>
+      </div>
+      <div class="panel">
+        <label for="round-duration">Czas rundy</label><select id="round-duration"><option value="30">30 sekund</option><option value="45">45 sekund</option><option value="60" selected>60 sekund</option><option value="90">90 sekund</option><option value="120">120 sekund</option></select>
+        <label for="difficulty">Poziom trudności</label><select id="difficulty"><option value="all">Wszystkie</option><option value="Łatwe">Łatwe</option><option value="Średnie">Średnie</option><option value="Trudne">Trudne</option></select>
+      </div>
+      <div class="panel"><div class="panel-heading"><div><strong>Kategorie</strong><small>Wybierz jedną lub kilka</small></div><button id="select-all-categories" class="text-button">Zaznacz wszystkie</button></div><div id="category-list" class="category-list"></div></div>
+      <button id="start-game" class="primary-button">Rozpocznij grę <span>→</span></button>
+    </section>
+    <section id="play-screen" class="screen">
+      <div class="play-top"><button class="back-button" id="quit-game">✕ Zakończ</button><span id="round-label">RUNDA 1</span></div>
+      <div id="team-turn" class="turn-label"></div>
+      <div class="timer-wrap"><div id="timer" class="timer">60</div><small>SEKUND</small></div>
+      <div id="word-card" class="word-card"><span class="eyebrow">TWOJE HASŁO</span><strong id="current-word">Gotowy?</strong><small id="word-category"></small></div>
+      <div id="team-controls" class="controls">
+        <button id="skip-word" class="secondary-button">Pomiń</button><button id="correct-word" class="primary-button">Odgadnięte ✓</button>
+      </div>
+      <div id="forehead-controls" class="controls hidden">
+        <button id="forehead-skip" class="secondary-button">Pomiń ↑</button><button id="forehead-correct" class="primary-button">Zgadłem ↓</button>
+      </div>
+      <p class="play-hint" id="play-hint">Podpowiadaj bez używania hasła ani jego części.</p>
+    </section>
+    <section id="round-end-screen" class="screen">
+      <p class="eyebrow">KONIEC CZASU</p><h2>Runda zakończona</h2><div class="round-score"><strong id="round-points">0</strong><span>zdobytych punktów</span></div>
+      <div id="round-summary"></div><button id="next-round" class="primary-button">Dalej <span>→</span></button>
+    </section>
+    <section id="results-screen" class="screen">
+      <p class="eyebrow">WYNIKI</p><h2>Gra zakończona!</h2><div id="final-scores" class="score-list"></div>
+      <button id="play-again" class="primary-button">Zagraj ponownie ↻</button><button class="secondary-button full" data-go="home-screen">Menu główne</button>
+    </section>
+    <footer class="footer">CZÓŁKO! <span>Wersja 1.0</span></footer>
+  </main>
+  <script src="./app.js" defer></script>
+</body>
+</html>

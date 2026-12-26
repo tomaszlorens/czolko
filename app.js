@@ -24,7 +24,7 @@ $("#start-game").addEventListener("click",()=>{state.difficulty=$("#difficulty")
 $("#correct-word").addEventListener("click",()=>mark(true));$("#skip-word").addEventListener("click",()=>mark(false));
 $("#forehead-correct").addEventListener("click",()=>mark(true));$("#forehead-skip").addEventListener("click",()=>mark(false));
 $("#next-round").addEventListener("click",next);$("#quit-game").addEventListener("click",quit);$("#play-again").addEventListener("click",()=>openSetup(state.mode));
-let tiltReady=false,tiltCooldown=false,tiltNeutral=0;
+let tiltReady=false,tiltCooldown=false;
 async function enableTilt(){
  if(typeof DeviceOrientationEvent==="undefined"){alert("Ta przeglądarka nie obsługuje czujnika ruchu. Użyj przycisków na ekranie.");return}
  try{
@@ -38,10 +38,12 @@ async function enableTilt(){
 }
 function onTilt(e){
  if(!tiltReady||state.mode!=="forehead"||!$("#play-screen").classList.contains("active")||tiltCooldown)return;
- const angle=Number(screen.orientation?.angle||window.orientation||0);
- const value=(Math.abs(angle)===90)?e.gamma:e.beta;
+ const rawAngle=Number(screen.orientation?.angle ?? window.orientation ?? 0);
+ const angle=((rawAngle%360)+360)%360;
+ let value=(angle===90||angle===270)?e.gamma:e.beta;
+ if(angle===270)value=-value;
  if(value===null||value===undefined)return;
- if(Math.abs(value)<18){tiltNeutral=value;return}
+ if(Math.abs(value)<18)return
  if(value>38||value< -38){
   tiltCooldown=true;
   mark(value>38);

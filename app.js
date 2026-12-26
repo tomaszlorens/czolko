@@ -1,9 +1,9 @@
 const state={mode:"teams",teams:[],teamIndex:0,round:1,maxRounds:5,duration:60,remaining:60,timerId:null,score:0,used:new Set(),words:[],current:null,category:"",difficulty:"all",roundScores:[],lastResults:[]};
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const screens=["home-screen","setup-screen","play-screen","round-end-screen","results-screen"];
+const screens=["home-screen","setup-screen","admin-screen","play-screen","round-end-screen","results-screen"];
 function show(id){screens.forEach(x=>$("#"+x).classList.toggle("active",x===id));window.scrollTo(0,0)}
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-async function loadWords(){try{const r=await fetch("./words.json");if(!r.ok)throw Error();state.words=await r.json()}catch(e){$("#current-word").textContent="Nie udało się wczytać haseł";}}
+async function loadWords(){try{const r=await fetch("./words.json");if(!r.ok)throw Error();const base=await r.json();state.baseWords=base;const saved=localStorage.getItem("czolko-words-v1");state.words=saved?JSON.parse(saved):base;if(!Array.isArray(state.words))throw Error("Nieprawidłowa baza")}catch(e){if(!state.words.length)$("#current-word").textContent="Nie udało się wczytać haseł";}}
 function getCategories(){return [...new Set(state.words.map(w=>w.category))].sort((a,b)=>a.localeCompare(b,"pl"))}
 function renderCategories(){const cats=getCategories();$("#category-list").innerHTML=cats.map((c,i)=>`<label class="category-option"><input type="checkbox" value="${escapeHtml(c)}" ${i<Math.min(8,cats.length)?"checked":""}><span>${escapeHtml(c)}</span></label>`).join("")}
 function renderTeamInputs(){const n=Number($("#team-count").value);$("#team-names").innerHTML=Array.from({length:n},(_,i)=>`<input aria-label="Nazwa drużyny ${i+1}" maxlength="20" value="Drużyna ${i+1}" data-team-name="${i}">`).join("")}
@@ -25,5 +25,47 @@ $("#correct-word").addEventListener("click",()=>mark(true));$("#skip-word").addE
 $("#forehead-correct").addEventListener("click",()=>mark(true));$("#forehead-skip").addEventListener("click",()=>mark(false));
 $("#next-round").addEventListener("click",next);$("#quit-game").addEventListener("click",quit);$("#play-again").addEventListener("click",()=>openSetup(state.mode));
 let tiltReady=false,tiltCooldown=false; async function enableTilt(){if(typeof DeviceOrientationEvent==="undefined"){alert("Ta przeglądarka nie obsługuje czujnika przechylenia. Użyj przycisków na ekranie.");return}try{if(typeof DeviceOrientationEvent.requestPermission==="function"){const permission=await DeviceOrientationEvent.requestPermission();if(permission!=="granted")throw Error("Brak zgody na czujnik")}window.addEventListener("deviceorientation",onTilt);tiltReady=true;$("#enable-tilt").textContent="Czujnik aktywny ✓"}catch(e){alert("Nie udało się włączyć czujnika. Możesz nadal używać przycisków.")}} function onTilt(e){if(!tiltReady||state.mode!=="forehead"||!$("#play-screen").classList.contains("active")||tiltCooldown||e.beta===null)return;if(e.beta>45||e.beta< -45){tiltCooldown=true;mark(e.beta>45);setTimeout(()=>tiltCooldown=false,650)}} $("#enable-tilt").addEventListener("click",enableTilt);
+
+// Panel zarządzania bazą haseł
+let editingWord=null;
+function persistWords(){localStorage.setItem("czolko-words-v1",JSON.stringify(state.words));}
+function refreshAdminFilters(){
+ const cats=getCategories();$("#category-suggestions").innerHTML=cats.map(c=>'<option value="'+escapeHtml(c)+'"></option>').join("");
+ const selected=$("#word-filter-category").value;
+ $("#word-filter-category").innerHTML='<option value="">Wszystkie kategorie</option>'+cats.map(c=>'<option value="'+escapeHtml(c)+'">'+escapeHtml(c)+'</option>').join("");
+ $("#word-filter-category").value=cats.includes(selected)?selected:"";
+ $("#admin-total").textContent=state.words.length;$("#admin-categories").textContent=cats.length;
+}
+function renderAdminWords(){
+ refreshAdminFilters();
+ const q=$("#word-search").value.trim().toLocaleLowerCase("pl"),cat=$("#word-filter-category").value,diff=$("#word-filter-difficulty").value;
+ const found=state.words.map((w,i)=>({...w,index:i})).filter(w=>(!q||w.word.toLocaleLowerCase("pl").includes(q))&&(!cat||w.category===cat)&&(!diff||w.difficulty===diff));
+ const shown=found.slice(0,100);
+ $("#admin-word-list").innerHTML=shown.length?shown.map(w=>'<div class="admin-word-row"><div class="admin-word-info"><strong>'+escapeHtml(w.word)+'</strong><small>'+escapeHtml(w.category)+' · '+escapeHtml(w.difficulty)+'</small></div><div class="admin-word-actions"><button data-edit-word="'+w.index+'" aria-label="Edytuj '+escapeHtml(w.word)+'" title="Edytuj">✎</button><button data-delete-word="'+w.index+'" aria-label="Usuń '+escapeHtml(w.word)+'" title="Usuń">×</button></div></div>').join(""):'<p class="admin-empty">Brak haseł pasujących do filtrów.</p>';
+ $("#admin-list-count").textContent="Wyświetlono "+shown.length+" z "+found.length+" wyników"+(found.length>100?". Zawęź wyszukiwanie, aby zobaczyć kolejne.":".");
+}
+function resetWordForm(){editingWord=null;$("#word-form").reset();$("#word-difficulty").value="Średnie";$("#word-form-title").textContent="Dodaj hasło";$("#save-word").textContent="Dodaj hasło";$("#cancel-edit").classList.add("hidden")}
+function openAdmin(){renderAdminWords();resetWordForm();show("admin-screen")}
+$("#open-admin").addEventListener("click",openAdmin);
+$("#word-form").addEventListener("submit",e=>{
+ e.preventDefault();const word=$("#word-input").value.trim(),category=$("#word-category-input").value.trim(),difficulty=$("#word-difficulty").value;
+ if(!word||!category)return;
+ const duplicate=state.words.findIndex((w,i)=>w.word.toLocaleLowerCase("pl")===word.toLocaleLowerCase("pl")&&i!==editingWord);
+ if(duplicate!==-1){alert("Takie hasło już istnieje w bazie.");return}
+ const entry={word,category,difficulty};
+ if(editingWord===null)state.words.push(entry);else state.words[editingWord]=entry;
+ persistWords();renderAdminWords();renderCategories();resetWordForm();
+});
+$("#cancel-edit").addEventListener("click",resetWordForm);
+$("#admin-word-list").addEventListener("click",e=>{
+ const edit=e.target.closest("[data-edit-word]"),del=e.target.closest("[data-delete-word]");
+ if(edit){const i=Number(edit.dataset.editWord),w=state.words[i];editingWord=i;$("#word-input").value=w.word;$("#word-category-input").value=w.category;$("#word-difficulty").value=w.difficulty;$("#word-form-title").textContent="Edytuj hasło";$("#save-word").textContent="Zapisz zmiany";$("#cancel-edit").classList.remove("hidden");$("#word-input").focus();return}
+ if(del){const i=Number(del.dataset.deleteWord),w=state.words[i];if(confirm('Usunąć hasło "'+w.word+'"?')){state.words.splice(i,1);persistWords();if(editingWord===i)resetWordForm();renderAdminWords();renderCategories()}}
+});
+["#word-search","#word-filter-category","#word-filter-difficulty"].forEach(s=>$(s).addEventListener(s==="#word-search"?"input":"change",renderAdminWords));
+$("#export-words").addEventListener("click",()=>{const blob=new Blob([JSON.stringify(state.words,null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="czolko-words.json";a.click();URL.revokeObjectURL(url)});
+$("#import-words").addEventListener("click",()=>$("#import-file").click());
+$("#import-file").addEventListener("change",async e=>{const file=e.target.files[0];if(!file)return;try{const parsed=JSON.parse(await file.text());if(!Array.isArray(parsed)||parsed.some(w=>!w||typeof w.word!=="string"||typeof w.category!=="string"||!["Łatwe","Średnie","Trudne"].includes(w.difficulty)))throw Error("Nieprawidłowy format");const seen=new Set();const clean=parsed.filter(w=>{const k=w.word.trim().toLocaleLowerCase("pl");if(!k||seen.has(k))return false;seen.add(k);w.word=w.word.trim();w.category=w.category.trim();return !!w.category});if(!clean.length)throw Error("Plik nie zawiera prawidłowych haseł");if(confirm("Zaimportować "+clean.length+" unikalnych haseł? Obecna baza zostanie zastąpiona.")){state.words=clean;persistWords();renderAdminWords();renderCategories();alert("Zaimportowano "+clean.length+" haseł.")}}catch(err){alert("Nie udało się zaimportować pliku: "+err.message)}e.target.value=""});
+$("#reset-words").addEventListener("click",()=>{if(confirm("Przywrócić oryginalną bazę? Wszystkie lokalne zmiany zostaną utracone.")){state.words=[...state.baseWords];persistWords();renderAdminWords();renderCategories();resetWordForm()}});
 loadWords().then(renderCategories);
 if("serviceWorker"in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));

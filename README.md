@@ -20,9 +20,9 @@ Aby opublikować ją jako stronę, włącz GitHub Pages w Settings → Pages →
 - Kategorie i poziom trudności.
 - Losowanie bez powtórek aż do wyczerpania wybranej puli.
 
-## Baza haseł
+## Baza haseł i panel administracyjny
 
-`words.json` zawiera ponad 1 000 unikalnych haseł w 22 kategoriach. Każdy wpis ma hasło, kategorię i poziom trudności. Duplikaty są usuwane bez rozróżniania wielkości liter.
+`words.json` zawiera ponad 1 000 unikalnych haseł w 22 kategoriach. W aplikacji kliknij ikonę koła zębatego w prawym górnym rogu, aby otworzyć panel zarządzania. Możesz dodawać, edytować i usuwać hasła, tworzyć kategorie, filtrować bazę oraz importować i eksportować pliki JSON. Zmiany zapisują się lokalnie w przeglądarce (localStorage), nie modyfikują automatycznie pliku w GitHub. Aby przenieść zmiany do repozytorium, wyeksportuj JSON i zastąp nim `words.json`. Import sprawdza format i usuwa duplikaty.
 
 ## Technologie
 

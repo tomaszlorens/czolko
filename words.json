@@ -1450,11 +1450,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "astronauta",
-    "category": "Nauka i kosmos",
-    "difficulty": "Łatwe"
-  },
-  {
     "word": "rakieta kosmiczna",
     "category": "Nauka i kosmos",
     "difficulty": "Średnie"
@@ -1635,11 +1630,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "grawitacja",
-    "category": "Pojęcia",
-    "difficulty": "Średnie"
-  },
-  {
     "word": "nostalgia",
     "category": "Pojęcia",
     "difficulty": "Średnie"
@@ -1708,11 +1698,6 @@
     "word": "Kubuś Puchatek",
     "category": "Postacie fikcyjne",
     "difficulty": "Średnie"
-  },
-  {
-    "word": "Shrek",
-    "category": "Postacie fikcyjne",
-    "difficulty": "Łatwe"
   },
   {
     "word": "Darth Vader",
@@ -1860,11 +1845,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "Lego",
-    "category": "Marki i firmy",
-    "difficulty": "Średnie"
-  },
-  {
     "word": "Google",
     "category": "Marki i firmy",
     "difficulty": "Średnie"
@@ -1898,11 +1878,6 @@
     "word": "Lidl",
     "category": "Marki i firmy",
     "difficulty": "Średnie"
-  },
-  {
-    "word": "Wawel",
-    "category": "Polska kultura",
-    "difficulty": "Łatwe"
   },
   {
     "word": "Smok Wawelski",
@@ -1951,11 +1926,6 @@
   },
   {
     "word": "Pączek",
-    "category": "Polska kultura",
-    "difficulty": "Średnie"
-  },
-  {
-    "word": "Oscypek",
     "category": "Polska kultura",
     "difficulty": "Średnie"
   },
@@ -2040,11 +2010,6 @@
     "difficulty": "Średnie"
   },
   {
-    "word": "startup",
-    "category": "Finanse i biznes",
-    "difficulty": "Średnie"
-  },
-  {
     "word": "faktura",
     "category": "Finanse i biznes",
     "difficulty": "Średnie"
@@ -2097,6 +2062,3116 @@
   {
     "word": "negocjacje",
     "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "łyżwy",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "deskorolka",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "skok wzwyż",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "skok o tyczce",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "rzut młotem",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "rzut oszczepem",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "zapasy",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "karate",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "taekwondo",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "muay thai",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "snooker",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "bilard",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kręgle",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "darts",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "wspinaczka lodowa",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "skoki narciarskie",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "biegi przełajowe",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "triathlon",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "formula 1",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "wyścigi konne",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "piłka nożna",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "futsal",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "hokej na lodzie",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "hokej na trawie",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "gimnastyka artystyczna",
+    "category": "Sport",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "gimnastyka sportowa",
+    "category": "Sport",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "szachy",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "paintball",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "łucznictwo",
+    "category": "Sport",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "strzelectwo sportowe",
+    "category": "Sport",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "babka piaskowa",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kluski śląskie",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kopytka",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kaszanka",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "flaki",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "barszcz czerwony",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "fasolka po bretońsku",
+    "category": "Jedzenie",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "sałatka jarzynowa",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "śledź",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kapusta kiszona",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kiełbasa",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "pasztet",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "racuchy",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "gofry",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "beza",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "ekler",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "makowiec",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "piernik",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "panna cotta",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "crème brûlée",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "focaccia",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "lasagne",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "risotto",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "paella",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "falafel",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "hummus",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "tabbouleh",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kimchi",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "tempura",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "mochi",
+    "category": "Jedzenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "aligator",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "gepard",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "lampart",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "pantera",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "tygrys",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "lew",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "zebra",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "nosorożec",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "hipopotam",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "łoś",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "jeleń",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "daniel",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "dzik",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "skunks",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "szop pracz",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "koala",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "leniwiec",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "mrówkojad",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "foka",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "lew morski",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "orka",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "rekin",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "meduza",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "homar",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "krab",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "szczupak",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "karp",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "łosoś",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "koliber",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "pelikan",
+    "category": "Zwierzęta",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "laptop",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "tablet",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "smartwatch",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "router",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "modem",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "dysk twardy",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "dysk SSD",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "procesor",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "monitor",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "mysz komputerowa",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "drukarka",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "skaner",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "projektor",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "mikrofon",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "głośnik",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "powerbank",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "system operacyjny",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "przeglądarka",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "programista",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "debugowanie",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "cyberbezpieczeństwo",
+    "category": "Technologia",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "blockchain",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "metaverse",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "deepfake",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "chatbot",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "rozpoznawanie twarzy",
+    "category": "Technologia",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "rozszerzona rzeczywistość",
+    "category": "Technologia",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "autonomiczny samochód",
+    "category": "Technologia",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "światłowód",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "dom inteligentny",
+    "category": "Technologia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Król Lew",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Toy Story",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Gdzie jest Nemo",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Madagaskar",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Epoka lodowcowa",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Kung Fu Panda",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Minionki",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Czarodziej z Oz",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Piraci z Karaibów",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Szybcy i wściekli",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Mission Impossible",
+    "category": "Popkultura",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "Park Jurajski",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Ojciec chrzestny",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Forrest Gump",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Rocky",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Terminator",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Obcy",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Pulp Fiction",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Breaking Bad",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "The Office",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Friends",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Rick i Morty",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Black Mirror",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Squid Game",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Dom z papieru",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Peaky Blinders",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Euforia",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "The Last of Us",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Diuna",
+    "category": "Popkultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Big Ben",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Statua Wolności",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Krzywa Wieża w Pizie",
+    "category": "Miejsca",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "Luwr",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Akropol",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Taj Mahal",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Petra",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Angkor Wat",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Chichen Itza",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Burj Khalifa",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Pałac Kultury i Nauki",
+    "category": "Miejsca",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "Morskie Oko",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Giewont",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Bieszczady",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Puszcza Białowieska",
+    "category": "Miejsca",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "Hel",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Sopot",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Gdańsk",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Wrocław",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Poznań",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Łódź",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Rzym",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Paryż",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Londyn",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Barcelona",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Praga",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Budapeszt",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Lizbona",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Sydney",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Rio de Janeiro",
+    "category": "Miejsca",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "pustynia",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "puszcza",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "las deszczowy",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "łąka",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "bagno",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "torfowisko",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "dolina",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kanion",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "zatoka",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "cieśnina",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "archipelag",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "wyspa",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "wodospad Niagara",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Amazonka",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Nil",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Missisipi",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Dunaj",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Wisła",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Bałtyk",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Morze Czarne",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Ocean Spokojny",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "biegun północny",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "biegun południowy",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "monsoon",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "monsun",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "przypływ",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "odpływ",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "rosa",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "szron",
+    "category": "Przyroda",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "róża",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "stokrotka",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "chaber",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "rumianek",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "żonkil",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "narcyz",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "hiacynt",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "hortensja",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "piwonia",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "fiołek",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "bratek",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "pelargonia",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "begonia",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "papryka",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "pomidor",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "ogórek",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "dynia",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "marchew",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "burak",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "ziemniak",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "cebula",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "czosnek",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "szpinak",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "rukola",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "bazylia",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "rozmaryn",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "tymianek",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "oregano",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "szczypiorek",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kolendra",
+    "category": "Rośliny",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "blender",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "mikser",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "robot kuchenny",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "ekspres do kawy",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "opiekacz",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "frytkownica",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "air fryer",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "wentylator",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "klimatyzator",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "grzejnik",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kaloryfer",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "żelazko",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "suszarka do włosów",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "lokówka",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "maszynka do golenia",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "waga łazienkowa",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "lustro",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "zasłona",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "firanka",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "żaluzja",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "regał",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "biurko",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "stolik nocny",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "łóżko piętrowe",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kołdra",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "poduszka",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "prześcieradło",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "pościel",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kosz na śmieci",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "szczotka do toalety",
+    "category": "Dom i wyposażenie",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "jeansy",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "legginsy",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "dres",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "bluza",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "sweter",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "top",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "koszula",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "podkoszulek",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "piżama",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "szlafrok",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "strój kąpielowy",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "czapka z daszkiem",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "czapka zimowa",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "komin",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "apaszka",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "trampki",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "adidasy",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "botki",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kozaki",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "szpilki",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "klapki",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "mokasyny",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "nerka",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "torba",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "aktówka",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "zegarek kieszonkowy",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "spinki do mankietów",
+    "category": "Ubrania i dodatki",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "pociąg",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "autobus",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "autokar",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "samochód elektryczny",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "limuzyna",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "pickup",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "traktor",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kombajn",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "wózek widłowy",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "koparka",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "buldożer",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "betoniarka",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "ambulans",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "radiowóz",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "wóz strażacki",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "samolot pasażerski",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "szybowiec",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "motolotnia",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "deska SUP",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "motorówka",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "gondola",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "katamaran",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "transatlantyk",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "prom kosmiczny",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "teleferyk",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "wyciąg narciarski",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "wagon sypialny",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "peron",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "lotnisko",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "paszport",
+    "category": "Pojazdy i podróże",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "skrzypce",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "altówka",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "obój",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "klarnet",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "trąbka",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "tuba",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "puzon",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "banjo",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "ukulele",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "mandolina",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "marakasy",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "tamburyn",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "didgeridoo",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "gramofon",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "winyl",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "nuty",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "metronom",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "refren",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "zwrotka",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "improwizacja",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "koncert",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "recital",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "festiwal filmowy",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "scenariusz",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "charakteryzacja",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "montaż filmowy",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "animacja",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "komiks",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "origami",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "ceramika",
+    "category": "Muzyka i sztuka",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Saturn",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Jowisz",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Wenus",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Merkury",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Neptun",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Uran",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Pluton",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "asteroida",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "meteor",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "meteoryt",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "mgławica",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "supernowa",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "galaktyka",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "orbita",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "zaćmienie księżyca",
+    "category": "Nauka i kosmos",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "łazik marsjański",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "stacja kosmiczna",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "wahadłowiec",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kosmonauta",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "laboratorium",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "probówka",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kolba",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "wzór chemiczny",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "pierwiastek",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "układ okresowy",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "energia",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "magnes",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "elektryczność",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "fotosynteza",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "mitochondrium",
+    "category": "Nauka i kosmos",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "wizyta u dentysty",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "badanie lekarskie",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "wywiad",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "rozmowa kwalifikacyjna",
+    "category": "Codzienność",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "ślub",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "rocznica",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "urodziny",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "imieniny",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "wieczór panieński",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "wieczór kawalerski",
+    "category": "Codzienność",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "parapetówka",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "grill",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "piknik",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "spacer z psem",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "wyprowadzanie śmieci",
+    "category": "Codzienność",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "mycie okien",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "odśnieżanie",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "koszenie trawy",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "podlewanie kwiatów",
+    "category": "Codzienność",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "pakowanie walizki",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "odprawa na lotnisku",
+    "category": "Codzienność",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "kontrola bezpieczeństwa",
+    "category": "Codzienność",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "zakorkowana droga",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "awaria prądu",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "zgubione klucze",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "zepsuty telefon",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "wizyta kuriera",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "odbiór paczki",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "zakupy online",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "rezerwacja hotelu",
+    "category": "Codzienność",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "empatia",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "asertywność",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "ironia",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "sarkazm",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "hipokryzja",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "motywacja",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "determinacja",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "konsekwencja",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "lojalność",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "uczciwość",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "sprawiedliwość",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "solidarność",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "panika",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "stres",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "relaks",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "koncentracja",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "rozproszenie",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "inspiracja",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kreatywność",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "perfekcjonizm",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "prokrastynacja",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "rutyna",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "ryzyko",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "szansa",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "strategia",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "taktyka",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "paradoks",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "teoria",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "hipoteza",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "dowód",
+    "category": "Pojęcia",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Superman",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Wonder Woman",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Iron Man",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Hulk",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Thor",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Kapitan Ameryka",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Czarna Pantera",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Deadpool",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Joker",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Harley Quinn",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Thanos",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Loki",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Groot",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Dory",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Fiona",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Kot w butach",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Gru",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Dzwoneczek",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Ariel",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Kopciuszek",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Śpiąca Królewna",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Mulan",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Merida",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Vaiana",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Aladyn",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Dżin",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Tarzan",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Herkules",
+    "category": "Postacie fikcyjne",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Puma",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Reebok",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Under Armour",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "H&M",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Zara",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Decathlon",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Carrefour",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Auchan",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Biedronka",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Rossmann",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Orlen",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "PKO BP",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "ING",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "mBank",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Revolut",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Uber",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Bolt",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Airbnb",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Booking.com",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Amazon",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "eBay",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "PayPal",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Visa",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Mastercard",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Intel",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "AMD",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "NVIDIA",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Sony",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "PlayStation",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Xbox",
+    "category": "Marki i firmy",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Warszawa",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Krakowiak",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kujawiak",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "obwarzanek krakowski",
+    "category": "Polska kultura",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "pyry z gzikiem",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kwaśnica",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "czernina",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "mazurek wielkanocny",
+    "category": "Polska kultura",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "opłatek",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kolęda",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "dożynki",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "wianki",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Juwenalia",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Barbórka",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Wigilia",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Śmigus-dyngus",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Lajkonik",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Warszawska Syrenka",
+    "category": "Polska kultura",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "Bolek i Lolek",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Reksio",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Miś Uszatek",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Krecik",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Teleranek",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Familiada",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Jaka to melodia",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Kabaret Moralnego Niepokoju",
+    "category": "Polska kultura",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "Czesław Miłosz",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Wisława Szymborska",
+    "category": "Polska kultura",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "Olga Tokarczuk",
+    "category": "Polska kultura",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "przedsiębiorca",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "prezes",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "zarząd",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "udziałowiec",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "wspólnik",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "klient",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kontrahent",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "umowa",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "marża",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "przychód",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "dochód",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "strata",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "zysk",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "wycena",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kapitał",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "fundusz inwestycyjny",
+    "category": "Finanse i biznes",
+    "difficulty": "Trudne"
+  },
+  {
+    "word": "ETF",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "indeks giełdowy",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "hossa",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "bessa",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "broker",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "makler",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "dywersyfikacja",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "rynek",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "konkurencja",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "marketing",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "sprzedaż",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "abonament",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "subskrypcja",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "franczyza",
+    "category": "Finanse i biznes",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "chirurg",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "pielęgniarka",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "farmaceuta",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "psycholog",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "terapeuta",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "adwokat",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "notariusz",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "prokurator",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "policjant",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "żołnierz",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "marynarz",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "maszynista",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "konduktor",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "stewardesa",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kontroler lotów",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "elektryk",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "stolarz",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "spawacz",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "malarz",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "dekarz",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "brukarz",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "florysta",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "stylista",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "fryzjer",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kosmetyczka",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "barista",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "barman",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "sommelier",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "dziennikarz",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "prezenter",
+    "category": "Zawody",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "kamera",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "klaps filmowy",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "statysta",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "dubler",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "aktor",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "aktorka",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "scena",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "plan filmowy",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "premiera",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "recenzja",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Oscar",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "Złota Palma",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "napisy końcowe",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "ścieżka dźwiękowa",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "efekty specjalne",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "green screen",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "casting",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "reżyseria",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "producent",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "operator kamery",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "montażysta",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "scenografia",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "charakteryzator",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "dubbing",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "serial",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "odcinek",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "sezon",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "pilot serialu",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "zwiastun",
+    "category": "Film i seriale",
+    "difficulty": "Średnie"
+  },
+  {
+    "word": "maraton filmowy",
+    "category": "Film i seriale",
     "difficulty": "Średnie"
   }
 ]
